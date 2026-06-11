@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abimelek Castrezana — Blog</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <header>
+      <a href="index.html" class="site-name">Abimelek Castrezana</a>
+      <nav>
+        <a href="index.html">Blog</a>
+        <a href="cv.html">CV</a>
+        <button id="theme-toggle" aria-label="Cambiar tema">☀</button>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="articulos">
+        <h2>Artículos</h2>
+
+        <article>
+          <header>
+            <h3><a href="articulos/hacer-blog-con-IA.html">Cómo hacer un blog y CV estaticos y alojarlos gratis con IA?</a></h3>
+            <time datetime="2026-06-01">1 de junio de 2026</time>
+            <ul>
+              <li>IA</li>
+              <li>Productividad</li>
+            </ul>
+          </header>
+          <p>Una guía práctica para aprovechar las herramientas de inteligencia artificial y crear un currículum que destaque ante los reclutadores.</p>
+          <a href="articulos/hacer-blog-con-IA.html">Leer más</a>
+        </article>
+
+      </section>
+
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Abimelek Castrezana</p>
+      <nav>
+        <a href="https://github.com/abimelekcastrezana" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/abimelekcastrezana/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </footer>
+
+    <script>
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') { document.documentElement.dataset.theme = 'dark'; btn.textContent = '☽'; }
+      btn.addEventListener('click', () => {
+        const dark = document.documentElement.dataset.theme === 'dark';
+        document.documentElement.dataset.theme = dark ? '' : 'dark';
+        btn.textContent = dark ? '☀' : '☽';
+        localStorage.setItem('theme', dark ? 'light' : 'dark');
+      });
+    </script>
+  </body>
+</html>

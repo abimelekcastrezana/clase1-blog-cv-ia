@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV — Abimelek Castrezana</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+
+    <header>
+      <a href="index.html" class="site-name">Abimelek Castrezana</a>
+      <nav>
+        <a href="index.html">Blog</a>
+        <a href="cv.html">CV</a>
+        <button id="theme-toggle" aria-label="Cambiar tema">☀</button>
+      </nav>
+    </header>
+
+    <main>
+
+      <section id="perfil">
+        <p>Desarrollador Fullstack</p>
+        <address>
+          <a href="mailto:abimelekcastrezana@gmail.com">abimelekcastrezana@gmail.com</a>
+          <a href="https://github.com/abimelekcastrezana" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/abimelekcastrezana/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </address>
+        <p>Desarrollador fullstack con experiencia en la construcción de aplicaciones web escalables. Apasionado por las buenas prácticas de ingeniería y la integración de inteligencia artificial en productos reales.</p>
+      </section>
+
+      <section id="experiencia">
+        <h2>Experiencia</h2>
+
+        <article>
+          <h3>Desarrollador Fullstack</h3>
+          <p><strong>Empresa Ejemplo</strong></p>
+          <time datetime="2023-01">Enero 2023</time> — <time datetime="2026-06">Junio 2026</time>
+          <ul>
+            <li>Diseño e implementación de APIs REST y servicios backend con Node.js.</li>
+            <li>Desarrollo de interfaces de usuario con React y TypeScript.</li>
+            <li>Integración de modelos de lenguaje para automatizar flujos de trabajo internos.</li>
+          </ul>
+        </article>
+
+        <article>
+          <h3>Desarrollador Frontend</h3>
+          <p><strong>Empresa Anterior</strong></p>
+          <time datetime="2021-03">Marzo 2021</time> — <time datetime="2022-12">Diciembre 2022</time>
+          <ul>
+            <li>Maquetación y desarrollo de componentes reutilizables con React.</li>
+            <li>Colaboración en diseño de sistemas de diseño y guías de estilo.</li>
+            <li>Optimización de rendimiento y accesibilidad en aplicaciones web.</li>
+          </ul>
+        </article>
+
+      </section>
+
+      <section id="educacion">
+        <h2>Educación</h2>
+
+        <article>
+          <h3>Ingeniería en Sistemas Computacionales</h3>
+          <p><strong>Universidad Ejemplo</strong></p>
+          <time datetime="2017">2017</time> — <time datetime="2021">2021</time>
+        </article>
+
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+
+        <section>
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript / TypeScript</li>
+            <li>React</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Backend</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>PostgreSQL / MongoDB</li>
+            <li>REST APIs</li>
+          </ul>
+        </section>
+
+        <section>
+          <h3>Herramientas</h3>
+          <ul>
+            <li>Git &amp; GitHub</li>
+            <li>Docker</li>
+            <li>Linux</li>
+          </ul>
+        </section>
+
+      </section>
+
+      <section id="proyectos">
+        <h2>Proyectos destacados</h2>
+
+        <article>
+          <h3>Blog personal con IA</h3>
+          <p>Blog estático con sección de artículos y CV generado con asistencia de inteligencia artificial.</p>
+          <a href="index.html">Ver blog</a>
+        </article>
+
+      </section>
+
+      <section id="idiomas">
+        <h2>Idiomas</h2>
+        <ul>
+          <li>Español — nativo</li>
+          <li>Inglés — intermedio</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Abimelek Castrezana</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') { document.documentElement.dataset.theme = 'dark'; btn.textContent = '☽'; }
+      btn.addEventListener('click', () => {
+        const dark = document.documentElement.dataset.theme === 'dark';
+        document.documentElement.dataset.theme = dark ? '' : 'dark';
+        btn.textContent = dark ? '☀' : '☽';
+        localStorage.setItem('theme', dark ? 'light' : 'dark');
+      });
+    </script>
+  </body>
+</html>

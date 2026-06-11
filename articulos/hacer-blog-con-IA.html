@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Título del artículo — Abimelek Castrezana</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+
+    <header>
+      <a href="../index.html" class="site-name">Abimelek Castrezana</a>
+      <nav>
+        <a href="../index.html">Blog</a>
+        <a href="../cv.html">CV</a>
+        <button id="theme-toggle" aria-label="Cambiar tema">☀</button>
+      </nav>
+    </header>
+
+    <main>
+      <article>
+
+        <header>
+          <h1>Título del artículo</h1>
+          <time datetime="2026-06-11">11 de junio de 2026</time>
+          <ul>
+            <li>IA</li>
+            <li>Productividad</li>
+          </ul>
+        </header>
+
+        <section>
+          <h2>Introducción</h2>
+          <p>...</p>
+        </section>
+
+        <section>
+          <h2>Desarrollo</h2>
+          <p>...</p>
+          <pre><code>// código de ejemplo</code></pre>
+        </section>
+
+        <section>
+          <h2>Conclusión</h2>
+          <p>...</p>
+        </section>
+
+        <footer>
+          <a href="../index.html">← Volver al blog</a>
+        </footer>
+
+      </article>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Abimelek Castrezana</p>
+    </footer>
+
+    <script>
+      const btn = document.getElementById('theme-toggle');
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark') { document.documentElement.dataset.theme = 'dark'; btn.textContent = '☽'; }
+      btn.addEventListener('click', () => {
+        const dark = document.documentElement.dataset.theme === 'dark';
+        document.documentElement.dataset.theme = dark ? '' : 'dark';
+        btn.textContent = dark ? '☀' : '☽';
+        localStorage.setItem('theme', dark ? 'light' : 'dark');
+      });
+    </script>
+  </body>
+</html>
